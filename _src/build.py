@@ -612,11 +612,20 @@ def page_privacy(lang):
 
           <h2 id="products">Our games and apps</h2>
           <p>Store purchases and downloads through Google Play, the App Store, Steam or itch.io are handled by the store, which is responsible for its own data, such as payment details. We don't receive your payment details.</p>
-          <p>None of our products use third-party analytics. Psst shows optional rewarded ads (see below); the others show no ads.</p>
+          <p>None of our products use third-party analytics. Psst and the Wobble Wheels app have optional rewarded ads (see below); the others show no ads.</p>
 
           <h3>Wobble Wheels</h3>
-          <p>When you start the game, you get a guest account automatically, so your progress and online races work without signing up. We store a player ID, the display name you choose, your progress, garage and settings, and your race results, records and leaderboard placings. Your display name and results are visible to other players on leaderboards and in live races. You can link the guest account to Google to keep it across devices.</p>
-          <p>Data is stored with Supabase in Ireland (EU). The browser version also keeps some settings in your browser's local storage. Legal basis: contract, to deliver the game and its online features.</p>
+          <p>When you start the game, you get a guest account automatically, so your progress, online races and friends work without signing up. You can link the guest account to Google to keep it across devices.</p>
+          <ul>
+            <li><strong>Your player profile:</strong> a player ID, the display name you choose, your progress, items, garage and settings, your rank and league, your race results, records and the distance you've driven each month.</li>
+            <li><strong>Races and replays:</strong> the wheels you draw, a replay of your best run on each track and of your Sunday cup run, and section records. Other players see your name, your wheels and your replays on leaderboards and in races.</li>
+            <li><strong>Friends, guilds and private races:</strong> your friend code, friend requests and friends, the guild you're in (name, tag, members and its activity feed), and invites to private races. While you're online, your friends can see that you are.</li>
+            <li><strong>Reports and blocking:</strong> you can report another player's name, drawing or cheating. A report stores your player ID, theirs, the reason and a copy of the name or drawing, so we can review it. If three or more players report the same name or drawing, it's hidden for everyone until we've looked at it. Who you've blocked or hidden is saved in your profile.</li>
+            <li><strong>Performance reports:</strong> after a race the game saves how smoothly it ran (frame times and quality settings) for your last five races, with basic device details: browser or system version, screen size, number of processor cores, memory and graphics chip. We use it to make the game run well on more phones. It contains no location and no advertising ID.</li>
+            <li><strong>Rewarded ads (Android app only):</strong> the app can offer an optional video ad in exchange for an in-game reward, for example an extra cup entry or an item. You choose when to watch one; there are no ads between races and none in the browser version. Ads are served by Google AdMob, which receives your advertising ID, approximate location and device information. Before the first ad, people in the EU and UK are asked for consent in Google's consent form, and you can change your choice under Settings. Ads are switched off during the launch weeks.</li>
+            <li><strong>Updates:</strong> the game checks our server for new versions and downloads updates from it. Those requests send no personal data.</li>
+          </ul>
+          <p>The game's online data is stored with Supabase in Ireland (EU). It's kept in a shared game database that every copy of the game can read, which is how leaderboards, replays and friends work. Reports are the exception: only we can read them. The browser version also keeps settings and a copy of your progress in your browser's local storage. Legal basis: contract, to deliver the game and its online features; legitimate interest for reports and performance reports, to keep the game fair, safe and smooth; consent for rewarded ads.</p>
 
           <h3>Wyrmwind</h3>
           <p>Wyrmwind is a prototype and doesn't collect any personal data. We'll update this section before it does.</p>
@@ -659,7 +668,7 @@ def page_privacy(lang):
             <li><strong>Google Workspace</strong> for email.</li>
             <li><strong>GitHub Pages</strong> for hosting this website.</li>
             <li><strong>Expo</strong> and <strong>Google Firebase</strong> for push notifications in Psst.</li>
-            <li><strong>Google AdMob</strong> for rewarded ads in Psst, <strong>RevenueCat</strong> for Psst+ purchases, and <strong>Google Cloud Text-to-Speech</strong> for Psst+ AI voices.</li>
+            <li><strong>Google AdMob</strong> for rewarded ads in Psst and the Wobble Wheels app, <strong>RevenueCat</strong> for Psst+ purchases, and <strong>Google Cloud Text-to-Speech</strong> for Psst+ AI voices.</li>
             <li><strong>Google</strong> and <strong>Apple</strong> for sign-in, if you choose to use them.</li>
           </ul>
           <p>Some are US companies. Transfers outside the EU/EEA rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
@@ -677,7 +686,7 @@ def page_privacy(lang):
 
           <h2 id="changes">Changes</h2>
           <p>We update this policy when we change how we handle data, for example when a product launches or gets a new feature. The date at the top shows the latest change.</p>"""
-        lede = "Last updated 4 November 2026. What personal data we handle in our website, games and apps, why, and what rights you have."
+        lede = "Last updated 28 December 2026. What personal data we handle in our website, games and apps, why, and what rights you have."
         desc = "How VICCOM handles personal data on viccom.se and in Wobble Wheels, Wyrmwind, AnyLap and Psst."
         title = "Privacy policy"
     else:
@@ -698,11 +707,20 @@ def page_privacy(lang):
 
           <h2 id="products">Våra spel och appar</h2>
           <p>Köp och nedladdningar via Google Play, App Store, Steam eller itch.io hanteras av butiken, som ansvarar för sina egna uppgifter, till exempel betalning. Vi får aldrig dina betaluppgifter.</p>
-          <p>Ingen av våra produkter använder analys från tredje part. Psst visar frivilliga belöningsannonser (se nedan); de andra visar ingen reklam.</p>
+          <p>Ingen av våra produkter använder analys från tredje part. Psst och Wobble Wheels-appen har frivilliga belöningsannonser (se nedan); de andra visar ingen reklam.</p>
 
           <h3>Wobble Wheels</h3>
-          <p>När du startar spelet får du automatiskt ett gästkonto, så att framsteg och online-lopp fungerar utan registrering. Vi sparar ett spelar-id, det visningsnamn du väljer, dina framsteg, ditt garage och dina inställningar samt dina lopp, rekord och placeringar på topplistor. Visningsnamn och resultat syns för andra spelare på topplistor och i live-lopp. Du kan koppla gästkontot till Google för att behålla det mellan enheter.</p>
-          <p>Uppgifterna lagras hos Supabase i Irland (EU). Webbversionen sparar också vissa inställningar i webbläsarens lokala lagring. Rättslig grund är avtal, alltså att kunna leverera spelet och dess onlinefunktioner.</p>
+          <p>När du startar spelet får du automatiskt ett gästkonto, så att framsteg, online-lopp och vänner fungerar utan registrering. Du kan koppla gästkontot till Google för att behålla det mellan enheter.</p>
+          <ul>
+            <li><strong>Din spelarprofil:</strong> ett spelar-id, det visningsnamn du väljer, dina framsteg, föremål, ditt garage och dina inställningar, din rank och liga, dina lopp och rekord samt hur långt du kört varje månad.</li>
+            <li><strong>Lopp och repriser:</strong> hjulen du ritar, en repris av ditt bästa lopp på varje bana och av ditt lopp i söndagscupen, samt rekord på delsträckor. Andra spelare ser ditt namn, dina hjul och dina repriser på topplistor och i lopp.</li>
+            <li><strong>Vänner, gillen och privata lopp:</strong> din vänkod, vänförfrågningar och vänner, gillet du är med i (namn, tagg, medlemmar och gillets flöde) samt inbjudningar till privata lopp. När du är online kan dina vänner se det.</li>
+            <li><strong>Rapporter och blockering:</strong> du kan rapportera en annan spelares namn, ritning eller fusk. En rapport sparar ditt spelar-id, deras, orsaken och en kopia av namnet eller ritningen, så att vi kan granska den. Om tre eller fler spelare rapporterar samma namn eller ritning döljs det för alla tills vi har tittat på det. Vilka du har blockerat eller dolt sparas i din profil.</li>
+            <li><strong>Prestandarapporter:</strong> efter ett lopp sparar spelet hur jämnt det gick (bildtider och kvalitetsinställningar) för dina fem senaste lopp, tillsammans med enkla uppgifter om enheten: webbläsar- eller systemversion, skärmstorlek, antal processorkärnor, minne och grafikkrets. Vi använder det för att få spelet att fungera bra på fler mobiler. Det innehåller ingen plats och inget annons-id.</li>
+            <li><strong>Belöningsannonser (bara i Android-appen):</strong> appen kan erbjuda en frivillig videoannons i utbyte mot en belöning i spelet, till exempel ett extra försök i cupen eller ett föremål. Du väljer själv när du tittar; det finns inga annonser mellan loppen och inga i webbversionen. Annonserna visas av Google AdMob, som får ditt annons-id, din ungefärliga plats och information om enheten. Före den första annonsen får spelare i EU och Storbritannien lämna samtycke i Googles samtyckesformulär, och du kan ändra ditt val under Settings (Inställningar). Annonserna är avstängda de första veckorna efter släppet.</li>
+            <li><strong>Uppdateringar:</strong> spelet frågar vår server om nya versioner och laddar ner uppdateringar därifrån. De anropen skickar inga personuppgifter.</li>
+          </ul>
+          <p>Spelets onlinedata lagras hos Supabase i Irland (EU). Den ligger i en gemensam speldatabas som alla exemplar av spelet kan läsa, och det är så topplistor, repriser och vänner fungerar. Undantaget är rapporter: dem kan bara vi läsa. Webbversionen sparar också inställningar och en kopia av dina framsteg i webbläsarens lokala lagring. Rättslig grund är avtal, för att leverera spelet och dess onlinefunktioner; berättigat intresse för rapporter och prestandarapporter, för att hålla spelet rättvist, tryggt och smidigt; samtycke för belöningsannonser.</p>
 
           <h3>Wyrmwind</h3>
           <p>Wyrmwind är en prototyp och samlar inte in några personuppgifter. Vi uppdaterar det här avsnittet innan det ändras.</p>
@@ -745,7 +763,7 @@ def page_privacy(lang):
             <li><strong>Google Workspace</strong> för e-post.</li>
             <li><strong>GitHub Pages</strong> för den här webbplatsen.</li>
             <li><strong>Expo</strong> och <strong>Google Firebase</strong> för pushnotiser i Psst.</li>
-            <li><strong>Google AdMob</strong> för belöningsannonser i Psst, <strong>RevenueCat</strong> för köp av Psst+ och <strong>Google Cloud Text-to-Speech</strong> för AI-röster i Psst+.</li>
+            <li><strong>Google AdMob</strong> för belöningsannonser i Psst och Wobble Wheels-appen, <strong>RevenueCat</strong> för köp av Psst+ och <strong>Google Cloud Text-to-Speech</strong> för AI-röster i Psst+.</li>
             <li><strong>Google</strong> och <strong>Apple</strong> för inloggning, om du väljer att använda dem.</li>
           </ul>
           <p>Vissa av dem är amerikanska företag. När uppgifter överförs utanför EU/EES sker det med stöd av EU:s och USA:s ramverk för dataskydd eller EU-kommissionens standardavtalsklausuler.</p>
@@ -763,7 +781,7 @@ def page_privacy(lang):
 
           <h2 id="changes">Ändringar</h2>
           <p>Vi uppdaterar policyn när vi ändrar hur vi hanterar uppgifter, till exempel när en produkt släpps eller får en ny funktion. Datumet högst upp visar när den senast ändrades.</p>"""
-        lede = "Senast uppdaterad 4 november 2026. Vilka personuppgifter vi hanterar på webbplatsen och i våra spel och appar, varför, och vilka rättigheter du har."
+        lede = "Senast uppdaterad 28 december 2026. Vilka personuppgifter vi hanterar på webbplatsen och i våra spel och appar, varför, och vilka rättigheter du har."
         desc = "Hur VICCOM hanterar personuppgifter på viccom.se och i Wobble Wheels, Wyrmwind, AnyLap och Psst."
         title = "Integritetspolicy"
     return doc_page(lang, "privacy", title, desc, lede, toc, body)
@@ -810,12 +828,14 @@ def page_delete(lang):
             <li>Email address and display name</li>
             <li>Progress, garage, settings and saves in the cloud</li>
             <li>Race results, records and leaderboard placings</li>
+            <li>Wobble Wheels: your replays, cup runs and section records, your friends and friend requests, your guild membership, your performance reports and the reports you've filed. Guilds you <em>lead</em> are deleted too, so hand the lead to another member first if you want the guild to live on.</li>
             <li>Psst: your anonymous ID, display name, push token, your memberships, the alerts you sent, your edit and voice counters, and your Psst+ status in our database. Groups you <em>own</em> are deleted too, with their buttons and voice clips, so the other members lose that group. If you want it to live on, hand it over by email first.</li>
           </ul>
 
           <h2 id="kept">What we keep</h2>
           <ul>
             <li><strong>Backups</strong> of the database may contain your data for up to 30 days after deletion. Then it's gone.</li>
+            <li><strong>Reports other players filed about you</strong> in Wobble Wheels (your player ID, the reason and a copy of the name or drawing) are kept until we've handled them, so a reported name or drawing can't come back on a new account.</li>
             <li><strong>Emails to support</strong>, including the deletion request, are kept for up to 24 months so we can show the request was handled.</li>
             <li><strong>Purchases</strong> made through Google Play or the App Store are handled by the store and aren't affected. Purchases made directly from VICCOM are kept for seven years under Swedish bookkeeping law.</li>
           </ul>
@@ -859,12 +879,14 @@ def page_delete(lang):
             <li>E-postadress och visningsnamn</li>
             <li>Framsteg, garage, inställningar och sparat i molnet</li>
             <li>Lopp, rekord och placeringar på topplistor</li>
+            <li>Wobble Wheels: dina repriser, cuplopp och delsträckerekord, dina vänner och vänförfrågningar, ditt medlemskap i gillet, dina prestandarapporter och rapporterna du själv har skickat. Gillen du <em>leder</em> raderas också, så lämna över ledarskapet till en annan medlem först om du vill att gillet ska finnas kvar.</li>
             <li>Psst: ditt anonyma id, visningsnamn, push-token, dina medlemskap, signalerna du skickat, dina räknare för ändringar och röster, samt din Psst+-status i vår databas. Grupper du <em>äger</em> raderas också, med sina knappar och röstklipp, så de andra medlemmarna förlorar gruppen. Vill du att den ska leva vidare, lämna över den via mejl först.</li>
           </ul>
 
           <h2 id="kept">Vad som sparas</h2>
           <ul>
             <li><strong>Säkerhetskopior</strong> av databasen kan innehålla dina uppgifter i upp till 30 dagar efter raderingen. Därefter är de borta.</li>
+            <li><strong>Rapporter som andra spelare skickat om dig</strong> i Wobble Wheels (ditt spelar-id, orsaken och en kopia av namnet eller ritningen) sparas tills vi har hanterat dem, så att ett rapporterat namn eller en ritning inte kan komma tillbaka på ett nytt konto.</li>
             <li><strong>Mejl till support</strong>, inklusive själva raderingsbegäran, sparas i upp till 24 månader så att vi kan visa att begäran har hanterats.</li>
             <li><strong>Köp</strong> via Google Play eller App Store hanteras av butiken och påverkas inte. Köp gjorda direkt hos VICCOM sparas i sju år enligt bokföringslagen.</li>
           </ul>
